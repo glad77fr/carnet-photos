@@ -1,0 +1,357 @@
+{
+ "_hash": "c7f9bf168c15ee58364bb80d6c67464ceaba6d0c",
+ "_demande": "7b2d765379b3aea99c0e2043c19f5017963b8f7d",
+ "photos": {
+  "plage-kendwa-beach": {
+   "credit": "Giuseppe palumbo, CC0, via Wikimedia Commons",
+   "titre": "File:Carmen fiano kendwa zanzibar tanzania.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Carmen_fiano_kendwa_zanzibar_tanzania.jpg",
+   "illustration": null,
+   "requete": "Kendwa beach Zanzibar",
+   "fichier": "plage-kendwa-beach.jpg"
+  },
+  "plage-nungwi-beach": {
+   "credit": "Niceley, CC BY-SA 4.0, via Wikimedia Commons",
+   "titre": "File:Nungwi-Beach-Zanzibar.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nungwi-Beach-Zanzibar.jpg",
+   "illustration": null,
+   "requete": "Nungwi beach Zanzibar",
+   "fichier": "plage-nungwi-beach.jpg"
+  },
+  "plage-banc-de-sable-de-kwale-safari-blue": {
+   "credit": "lazyweaver, CC BY 3.0, via Wikimedia Commons",
+   "titre": "File:Small island near Kwale island - panoramio.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Small_island_near_Kwale_island_-_panoramio.jpg",
+   "illustration": null,
+   "requete": "Kwale island Zanzibar",
+   "fichier": "plage-banc-de-sable-de-kwale-safari-blue.jpg"
+  },
+  "plage-plage-de-stone-town-shangani": {
+   "credit": "This Photo was taken by Timothy A. Gonsalves. Feel free to use my photos, but pl, CC BY-SA 4.0, via Wikimedia Commons",
+   "titre": "File:South Waterfront Stone Town Oct26 A7CR 14689.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:South_Waterfront_Stone_Town_Oct26_A7CR_14689.jpg",
+   "illustration": null,
+   "requete": "Shangani beach Stone Town",
+   "fichier": "plage-plage-de-stone-town-shangani.jpg"
+  },
+  "site-parc-national-de-tarangire": {
+   "credit": "Ntahonsigaye, CC0, via Wikimedia Commons",
+   "titre": "File:Des éléphants en vedette dans le parc de Tarangire.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Des_%C3%A9l%C3%A9phants_en_vedette_dans_le_parc_de_Tarangire.jpg",
+   "illustration": null,
+   "requete": "Tarangire elephants baobab",
+   "fichier": "site-parc-national-de-tarangire.jpg"
+  },
+  "site-cratere-du-ngorongoro": {
+   "credit": "Giles Laurent, CC BY-SA 4.0, via Wikimedia Commons",
+   "titre": "File:013 Black-backed jackal in the Ngorongoro Crater Photo by Giles Laurent.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:013_Black-backed_jackal_in_the_Ngorongoro_Crater_Photo_by_Giles_Laurent.jpg",
+   "illustration": null,
+   "requete": "Ngorongoro Crater",
+   "fichier": "site-cratere-du-ngorongoro.jpg"
+  },
+  "site-parc-national-du-lac-manyara": {
+   "credit": "Gaurav Pandit, CC BY-SA 3.0, via Wikimedia Commons",
+   "titre": "File:Lake Manyara Wildlife.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lake_Manyara_Wildlife.jpg",
+   "illustration": null,
+   "requete": "Lake Manyara National Park",
+   "fichier": "site-parc-national-du-lac-manyara.jpg"
+  },
+  "site-mto-wa-mbu-en-tuk-tuk-local-routes-cultural-tours": {
+   "credit": "Monstorm, CC BY-SA 4.0, via Wikimedia Commons",
+   "titre": "File:Kyrkan i Mto wa Mbu.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kyrkan_i_Mto_wa_Mbu.jpg",
+   "illustration": null,
+   "requete": "Mto wa Mbu Tanzania",
+   "fichier": "site-mto-wa-mbu-en-tuk-tuk-local-routes-cultural-tours.jpg"
+  },
+  "site-vieille-ville-de-stone-town": {
+   "credit": "Eric Kilby, CC BY-SA 2.0, via Wikimedia Commons",
+   "titre": "File:Door in the Corner - Old building in Zanzibar Stone Town.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Door_in_the_Corner_-_Old_building_in_Zanzibar_Stone_Town.jpg",
+   "illustration": null,
+   "requete": "Stone Town Zanzibar door",
+   "fichier": "site-vieille-ville-de-stone-town.jpg"
+  },
+  "site-prison-island-changuu": {
+   "credit": "Diego Delso, CC BY-SA 4.0, via Wikimedia Commons",
+   "titre": "File:Tortuga gigante de Aldabra (Aldabrachelys gigantea), isla Changuu, Tanzania, 2024-05-31, DD 08.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tortuga_gigante_de_Aldabra_(Aldabrachelys_gigantea),_isla_Changuu,_Tanzania,_2024-05-31,_DD_08.jpg",
+   "illustration": null,
+   "requete": "Changuu Island tortoise",
+   "fichier": "site-prison-island-changuu.jpg"
+  },
+  "site-ferme-aux-epices-de-kidichi-to-the-hill": {
+   "credit": "Rwebogora, CC BY-SA 4.0, via Wikimedia Commons",
+   "titre": "File:Handmade Crown by Spice Farm artists, Zanzibar.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Handmade_Crown_by_Spice_Farm_artists,_Zanzibar.jpg",
+   "illustration": null,
+   "requete": "Zanzibar spice farm",
+   "fichier": "site-ferme-aux-epices-de-kidichi-to-the-hill.jpg"
+  },
+  "site-aquarium-naturel-baraka": {
+   "credit": "Paul W, CC0, via Wikimedia Commons",
+   "titre": "File:Bathers on Nungwi Beach, Zanzibar, Tanzania.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bathers_on_Nungwi_Beach,_Zanzibar,_Tanzania.jpg",
+   "illustration": "Nungwi",
+   "requete": "Nungwi beach Tanzania Zanzibar",
+   "fichier": "site-aquarium-naturel-baraka.jpg"
+  },
+  "site-mnemba-en-boutre-prive-dream-dhow": {
+   "credit": "I've Got It On Film!, CC BY 2.0, via Wikimedia Commons",
+   "titre": "File:Mnemba Atoll - 51861330937.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mnemba_Atoll_-_51861330937.jpg",
+   "illustration": null,
+   "requete": "Mnemba Atoll",
+   "fichier": "site-mnemba-en-boutre-prive-dream-dhow.jpg"
+  },
+  "site-foret-de-jozani": {
+   "credit": "Diego Delso, CC BY-SA 4.0, via Wikimedia Commons",
+   "titre": "File:Colobo rojo de Zanzíbar (Piliocolobus kirkii), parque nacional de la Bahía Jozani Chwaka, Zanzíbar, Tanzania, 2024-06-02, DD 26.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Colobo_rojo_de_Zanz%C3%ADbar_(Piliocolobus_kirkii),_parque_nacional_de_la_Bah%C3%ADa_Jozani_Chwaka,_Zanz%C3%ADbar,_Tanzania,_2024-06-02,_DD_26.jpg",
+   "illustration": null,
+   "requete": "Zanzibar red colobus Jozani",
+   "fichier": "site-foret-de-jozani.jpg"
+  },
+  "site-safari-blue": {
+   "credit": "This Photo was taken by Timothy A. Gonsalves. Feel free to use my photos, but pl, CC BY-SA 4.0, via Wikimedia Commons",
+   "titre": "File:Fishing Boat Fumba Zanzibar Oct26 A7CR 14369.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Fishing_Boat_Fumba_Zanzibar_Oct26_A7CR_14369.jpg",
+   "illustration": "Fumba",
+   "requete": "Fumba Tanzania Zanzibar",
+   "fichier": "site-safari-blue.jpg"
+  },
+  "site-ferme-aux-epices-mussa-abasi-kisongoni": {
+   "credit": "Zoheb, CC BY-SA 3.0, via Wikimedia Commons",
+   "titre": "File:Kendwa Beach (Sunset Kendwa Hotel).JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Kendwa_Beach_(Sunset_Kendwa_Hotel).JPG",
+   "illustration": "Kendwa",
+   "requete": "Kendwa beach Tanzania Zanzibar",
+   "fichier": "site-ferme-aux-epices-mussa-abasi-kisongoni.jpg"
+  },
+  "site-terrasse-du-tarangire-safari-lodge-au-coucher-du-soleil": {
+   "credit": "Harvey Barrison from Massapequa, NY, USA, CC BY-SA 2.0, via Wikimedia Commons",
+   "titre": "File:Tarangire 2012 05 28 1837 (7468547974).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tarangire_2012_05_28_1837_(7468547974).jpg",
+   "illustration": null,
+   "requete": "Tarangire Safari Lodge",
+   "fichier": "site-terrasse-du-tarangire-safari-lodge-au-coucher-du-soleil.jpg"
+  },
+  "site-marche-de-nuit-de-forodhani": {
+   "credit": "Adam Jones from Kelowna, BC, Canada, CC BY-SA 2.0, via Wikimedia Commons",
+   "titre": "File:Food Vendor in Forodhani Gardens at Night - Stone Town - Zanzibar - Tanzania (8868676141).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Food_Vendor_in_Forodhani_Gardens_at_Night_-_Stone_Town_-_Zanzibar_-_Tanzania_(8868676141).jpg",
+   "illustration": null,
+   "requete": "Forodhani Gardens night market",
+   "fichier": "site-marche-de-nuit-de-forodhani.jpg"
+  },
+  "site-toit-terrasse-d-emerson-spice": {
+   "credit": "Eric Kilby from Somerville, MA, USA, CC BY-SA 2.0, via Wikimedia Commons",
+   "titre": "File:Stone Town Sunset (53927166794).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Stone_Town_Sunset_(53927166794).jpg",
+   "illustration": null,
+   "requete": "Emerson Spice Stone Town",
+   "fichier": "site-toit-terrasse-d-emerson-spice.jpg"
+  },
+  "site-boutre-au-coucher-du-soleil-depuis-kendwa": {
+   "credit": "Rod Waddington from Kergunyah, Australia, CC BY-SA 2.0, via Wikimedia Commons",
+   "titre": "File:Dhow Sunset, Zanzibar (10164046475).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Dhow_Sunset,_Zanzibar_(10164046475).jpg",
+   "illustration": null,
+   "requete": "dhow sunset Zanzibar",
+   "fichier": "site-boutre-au-coucher-du-soleil-depuis-kendwa.jpg"
+  },
+  "hebergement-tarangire-safari-lodge": {
+   "credit": "Harvey Barrison from Massapequa, NY, USA, CC BY-SA 2.0, via Wikimedia Commons",
+   "titre": "File:Tarangire 2012 05 28 1839 (7468546600).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tarangire_2012_05_28_1839_(7468546600).jpg",
+   "illustration": null,
+   "requete": "Tarangire Safari Lodge",
+   "fichier": "hebergement-tarangire-safari-lodge.jpg"
+  },
+  "hebergement-acacia-farm-lodge": {
+   "credit": "Zenith4237, CC BY-SA 4.0, via Wikimedia Commons",
+   "titre": "File:Coffee Farm near Karatu (10).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Coffee_Farm_near_Karatu_(10).jpg",
+   "illustration": null,
+   "requete": "Karatu coffee plantation",
+   "fichier": "hebergement-acacia-farm-lodge.jpg"
+  },
+  "hebergement-park-hyatt-zanzibar": {
+   "credit": "This Photo was taken by Timothy A. Gonsalves. Feel free to use my photos, but pl, CC BY-SA 4.0, via Wikimedia Commons",
+   "titre": "File:Beach Stone Town Zanzibar Oct26 A7CR 14408.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Beach_Stone_Town_Zanzibar_Oct26_A7CR_14408.jpg",
+   "illustration": "Stone Town",
+   "requete": "Stone Town beach Tanzania Zanzibar",
+   "fichier": "hebergement-park-hyatt-zanzibar.jpg"
+  },
+  "restaurant-the-rock-restaurant": {
+   "credit": "Rod Waddington, CC BY-SA 2.0, via Wikimedia Commons",
+   "titre": "File:The Rock Restaurant, Zanzibar (53801362304).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Rock_Restaurant,_Zanzibar_(53801362304).jpg",
+   "illustration": null,
+   "requete": "The Rock restaurant Zanzibar",
+   "fichier": "restaurant-the-rock-restaurant.jpg"
+  },
+  "plat-urojo-zanzibar-mix": {
+   "credit": "Sarumakame, CC BY-SA 4.0, via Wikimedia Commons",
+   "titre": "File:Ark is docking from Bagamoyo Tanzania.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ark_is_docking_from_Bagamoyo_Tanzania.jpg",
+   "illustration": null,
+   "requete": "Urojo Zanzibar",
+   "fichier": "plat-urojo-zanzibar-mix.jpg"
+  },
+  "plat-pilau": {
+   "credit": "Mizu basyo at Japanese Wikipedia, CC BY-SA 3.0, via Wikimedia Commons",
+   "titre": "File:Polu.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Polu.jpg",
+   "illustration": null,
+   "requete": "Pilau rice",
+   "fichier": "plat-pilau.jpg"
+  },
+  "plat-curry-de-poulpe-pweza": {
+   "credit": "Jubair1985, CC BY-SA 4.0, via Wikimedia Commons",
+   "titre": "File:Octopus Fry.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Octopus_Fry.jpg",
+   "illustration": null,
+   "requete": "Octopus curry",
+   "fichier": "plat-curry-de-poulpe-pweza.jpg"
+  },
+  "plat-mishkaki": {
+   "credit": "Tcg1111, CC BY-SA 4.0, via Wikimedia Commons",
+   "titre": "File:Traditional Tanzanian food - pilau kuku, mishkaki, ndizi, &c..JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Traditional_Tanzanian_food_-_pilau_kuku,_mishkaki,_ndizi,_%26c..JPG",
+   "illustration": null,
+   "requete": "Mishkaki",
+   "fichier": "plat-mishkaki.jpg"
+  },
+  "plat-chipsi-mayai": {
+   "credit": "Josefito123, CC0, via Wikimedia Commons",
+   "titre": "File:Chipsi mayai en Morogoro 20251201 203826.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Chipsi_mayai_en_Morogoro_20251201_203826.jpg",
+   "illustration": null,
+   "requete": "Chipsi mayai",
+   "fichier": "plat-chipsi-mayai.jpg"
+  },
+  "plat-nyama-choma": {
+   "credit": "safaritravelplus, CC0, via Wikimedia Commons",
+   "titre": "File:Nyama choma barbeque.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nyama_choma_barbeque.jpg",
+   "illustration": null,
+   "requete": "Nyama choma",
+   "fichier": "plat-nyama-choma.jpg"
+  },
+  "plat-jus-de-canne-miwa": {
+   "credit": "Sayhi2kojo, CC BY-SA 4.0, via Wikimedia Commons",
+   "titre": "File:Sugarcane juice Flavours.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sugarcane_juice_Flavours.jpg",
+   "illustration": null,
+   "requete": "Sugarcane juice",
+   "fichier": "plat-jus-de-canne-miwa.jpg"
+  },
+  "base-kilimandjaro-1-nuit": {
+   "credit": "Muhammad Mahdi Karim, GFDL 1.2, via Wikimedia Commons",
+   "titre": "File:Mount Kilimanjaro.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mount_Kilimanjaro.jpg",
+   "illustration": null,
+   "requete": "Mount Kilimanjaro from Moshi",
+   "fichier": "base-kilimandjaro-1-nuit.jpg"
+  },
+  "base-tarangire-1-nuit": {
+   "credit": "Leyo, CC BY-SA 2.5 ch, via Wikimedia Commons",
+   "titre": "File:Elefanten fressen Baobab-Rinde.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Elefanten_fressen_Baobab-Rinde.jpg",
+   "illustration": null,
+   "requete": "Tarangire baobab elephants",
+   "fichier": "base-tarangire-1-nuit.jpg"
+  },
+  "base-karatu-2-nuits": {
+   "credit": "Zenith4237, CC BY-SA 4.0, via Wikimedia Commons",
+   "titre": "File:Coffee Farm near Karatu (09).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Coffee_Farm_near_Karatu_(09).jpg",
+   "illustration": null,
+   "requete": "Karatu Tanzania coffee farm",
+   "fichier": "base-karatu-2-nuits.jpg"
+  },
+  "base-stone-town-2-nuits": {
+   "credit": "This Photo was taken by Timothy A. Gonsalves. Feel free to use my photos, but pl, CC BY-SA 4.0, via Wikimedia Commons",
+   "titre": "File:Sail Boat Sunset Stone Town Zanzibar Oct26 OM3 1123.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sail_Boat_Sunset_Stone_Town_Zanzibar_Oct26_OM3_1123.jpg",
+   "illustration": null,
+   "requete": "Stone Town Zanzibar waterfront",
+   "fichier": "base-stone-town-2-nuits.jpg"
+  },
+  "base-kendwa-8-nuits": {
+   "credit": "The Erica Chang, CC BY 3.0, via Wikimedia Commons",
+   "titre": "File:Zanzibar, Tanzania - panoramio (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zanzibar,_Tanzania_-_panoramio_(2).jpg",
+   "illustration": null,
+   "requete": "Kendwa beach Zanzibar",
+   "fichier": "base-kendwa-8-nuits.jpg"
+  }
+ },
+ "manquants": [
+  "hebergement-kia-lodge",
+  "hebergement-gold-zanzibar-beach-house-spa",
+  "plat-pizza-de-zanzibar"
+ ],
+ "videos": {
+  "general-0": {
+   "url": "https://www.youtube.com/watch?v=blaRjrB-llQ",
+   "titre": "TANZANIA 🇹🇿 1 Week SAFARI | Serengeti, Zanzibar, Ngorongoro Crater",
+   "chaine": "Karl Watson: Travel Documentaries",
+   "duree": 2361,
+   "vues": 367714
+  },
+  "general-1": {
+   "url": "https://www.youtube.com/watch?v=kRTYG_myKqQ",
+   "titre": "Top 10 Best All Inclusive 5 Star Resorts In ZANZIBAR, Tanzania",
+   "chaine": "Best Luxury Stays",
+   "duree": 825,
+   "vues": 685117
+  },
+  "site-parc-national-de-tarangire": {
+   "url": "https://www.youtube.com/watch?v=0-FQOAxnCnU",
+   "titre": "Our First African Safari! Tarangire National Park & Epic Wildlife Sightings",
+   "chaine": "Travels with Trouble",
+   "duree": 878,
+   "vues": 5947
+  },
+  "site-cratere-du-ngorongoro": {
+   "url": "https://www.youtube.com/watch?v=xi0Tymos8X0",
+   "titre": "You Won't Believe What Happened on our Tanzania Safari (Ngorongoro Crater)",
+   "chaine": "Ella McKendrick",
+   "duree": 767,
+   "vues": 441508
+  },
+  "site-vieille-ville-de-stone-town": {
+   "url": "https://www.youtube.com/watch?v=UafxCgg3DVM",
+   "titre": "Tour of Historic Stone Town in Zanzibar, Tanzania 🇹🇿",
+   "chaine": "Jason Billam Travel",
+   "duree": 1570,
+   "vues": 103059
+  },
+  "site-prison-island-changuu": {
+   "url": "https://www.youtube.com/watch?v=isfDQWl-uB0",
+   "titre": "Zanzibar Prison Island tour with Aldabra Giant Tortoises and slave market (Changuu Island)",
+   "chaine": "Marco “Marco X” Brese",
+   "duree": 222,
+   "vues": 9208
+  },
+  "site-mnemba-en-boutre-prive-dream-dhow": {
+   "url": "https://www.youtube.com/watch?v=mxmH0UqUiVs",
+   "titre": "Snorkeling at Mnemba Island, Zanzibar | TANZANIA",
+   "chaine": "APEWE",
+   "duree": 384,
+   "vues": 29046
+  },
+  "site-safari-blue": {
+   "url": "https://www.youtube.com/watch?v=MMBzVE85zOc",
+   "titre": "Safari Blue Tour | Zanzibar 2021",
+   "chaine": "Iryna Palok",
+   "duree": 597,
+   "vues": 42757
+  }
+ }
+}
