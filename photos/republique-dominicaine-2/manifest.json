@@ -1,0 +1,82 @@
+{
+ "_hash": "965e05e7a90aac89c1db71ddacbe6555a3896ee7",
+ "_demande": "a05d9d1ef1c4d9216a179fc58a27e32bb91d301f",
+ "photos": {
+  "whale": {
+   "credit": "Christopher Michel, CC BY 2.0, via Wikimedia Commons",
+   "titre": "File:Humpback Whales - South Bank.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Humpback_Whales_-_South_Bank.jpg",
+   "illustration": null,
+   "requete": "humpback whale Dominican Republic",
+   "fichier": "whale.jpg"
+  },
+  "catalina": {
+   "credit": "Dr. Ondřej Havelka (cestovatel), CC BY 4.0, via Wikimedia Commons",
+   "titre": "File:Isla Catalina, Caribbean.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Isla_Catalina,_Caribbean.jpg",
+   "illustration": null,
+   "requete": "Catalina Island Dominican Republic",
+   "fichier": "catalina.jpg"
+  },
+  "dominicus": {
+   "credit": "Mariordo (Mario Roberto Durán Ortiz), CC BY-SA 4.0, via Wikimedia Commons",
+   "titre": "File:Bayahibe 09 2018 0496.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bayahibe_09_2018_0496.jpg",
+   "illustration": null,
+   "requete": "Dominicus Bayahibe",
+   "fichier": "dominicus.jpg"
+  },
+  "sd-conde": {
+   "credit": "Martin Falbisoner, CC BY-SA 4.0, via Wikimedia Commons",
+   "titre": "File:Santo Domingo - Calle El Conde.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Santo_Domingo_-_Calle_El_Conde.JPG",
+   "illustration": null,
+   "requete": "Calle El Conde Santo Domingo",
+   "fichier": "sd-conde.jpg"
+  },
+  "sd-colon": {
+   "credit": "-wuppertaler, CC BY 4.0, via Wikimedia Commons",
+   "titre": "File:DOM Santo Domingo, Ciudad Colonial, Parque Colón 0005.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:DOM_Santo_Domingo,_Ciudad_Colonial,_Parque_Col%C3%B3n_0005.jpg",
+   "illustration": null,
+   "requete": "Parque Colon Santo Domingo",
+   "fichier": "sd-colon.jpg"
+  },
+  "sd-catedral": {
+   "credit": "Mariordo (Mario Roberto Durán Ortiz), CC BY-SA 4.0, via Wikimedia Commons",
+   "titre": "File:Catedral Primada CCSD 09 2018 1234.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Catedral_Primada_CCSD_09_2018_1234.jpg",
+   "illustration": null,
+   "requete": "Catedral Primada de America Santo Domingo",
+   "fichier": "sd-catedral.jpg"
+  },
+  "sd-ovando": {
+   "credit": "Desox7x, CC0, via Wikimedia Commons",
+   "titre": "File:Calle las Damas, Santo Domingo, Zona Colonial.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Calle_las_Damas,_Santo_Domingo,_Zona_Colonial.jpg",
+   "illustration": null,
+   "requete": "Calle Las Damas Santo Domingo",
+   "fichier": "sd-ovando.jpg"
+  },
+  "chicharron": {
+   "credit": "Soncco, CC BY-SA 3.0, via Wikimedia Commons",
+   "titre": "File:Chicharron Cerdo Cusco.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Chicharron_Cerdo_Cusco.jpg",
+   "illustration": null,
+   "requete": "Chicharron de cerdo",
+   "fichier": "chicharron.jpg"
+  },
+  "bayahibe-village": {
+   "credit": "Travelguideworldwide, CC BY-SA 4.0, via Wikimedia Commons",
+   "titre": "File:Bayahibe Village.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bayahibe_Village.jpg",
+   "illustration": null,
+   "requete": "Bayahibe village",
+   "fichier": "bayahibe-village.jpg"
+  }
+ },
+ "manquants": [
+  "morir"
+ ],
+ "videos": {}
+}
