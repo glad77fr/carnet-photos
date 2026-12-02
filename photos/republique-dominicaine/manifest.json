@@ -1,0 +1,454 @@
+{
+ "_hash": "0ffc31dc203f372232c05c0ffe6e85721a7fc874",
+ "_demande": "dba58ab1d866d5d2ac299e44cc9e1e1f8c57e3d8",
+ "photos": {
+  "plage-playa-las-ballenas": {
+   "credit": "-wuppertaler, CC BY 4.0, via Wikimedia Commons",
+   "titre": "File:DOM Las Terrenas, Playa Las Ballenas 0038.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:DOM_Las_Terrenas,_Playa_Las_Ballenas_0038.jpg",
+   "illustration": null,
+   "requete": "Playa Las Ballenas Las Terrenas",
+   "fichier": "plage-playa-las-ballenas.jpg"
+  },
+  "plage-playa-coson": {
+   "credit": "-wuppertaler, CC BY 4.0, via Wikimedia Commons",
+   "titre": "File:DOM Las Terrenas, Playa Cosón 0022.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:DOM_Las_Terrenas,_Playa_Cos%C3%B3n_0022.jpg",
+   "illustration": null,
+   "requete": "Playa Coson Las Terrenas",
+   "fichier": "plage-playa-coson.jpg"
+  },
+  "plage-playa-punta-popy": {
+   "credit": "-wuppertaler, CC BY 4.0, via Wikimedia Commons",
+   "titre": "File:DOM Las Terrenas, Playa Punta Popy 0015.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:DOM_Las_Terrenas,_Playa_Punta_Popy_0015.jpg",
+   "illustration": null,
+   "requete": "Punta Popy Las Terrenas",
+   "fichier": "plage-playa-punta-popy.jpg"
+  },
+  "plage-cayo-levantado": {
+   "credit": "Максим Улитин, CC BY 3.0, via Wikimedia Commons",
+   "titre": "File:Cayo Levantado, Samaná 32000, Dominican Republic - panoramio.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cayo_Levantado,_Saman%C3%A1_32000,_Dominican_Republic_-_panoramio.jpg",
+   "illustration": null,
+   "requete": "Cayo Levantado",
+   "fichier": "plage-cayo-levantado.jpg"
+  },
+  "plage-playa-rincon": {
+   "credit": "Danu Widjajanto, CC BY-SA 4.0, via Wikimedia Commons",
+   "titre": "File:Playa Rincón December 2020 2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Playa_Rinc%C3%B3n_December_2020_2.jpg",
+   "illustration": null,
+   "requete": "Playa Rincon Samana",
+   "fichier": "plage-playa-rincon.jpg"
+  },
+  "plage-playa-fronton": {
+   "credit": "Danu Widjajanto, CC BY-SA 4.0, via Wikimedia Commons",
+   "titre": "File:Playa Frontón December 2020 3.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Playa_Front%C3%B3n_December_2020_3.jpg",
+   "illustration": null,
+   "requete": "Playa Fronton Samana",
+   "fichier": "plage-playa-fronton.jpg"
+  },
+  "plage-playa-publica-de-bayahibe": {
+   "credit": "Reinhard Link from Germany, CC BY-SA 2.0, via Wikimedia Commons",
+   "titre": "File:Dominican-Republic - Bayahibe (16639402539).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Dominican-Republic_-_Bayahibe_(16639402539).jpg",
+   "illustration": null,
+   "requete": "Bayahibe beach",
+   "fichier": "plage-playa-publica-de-bayahibe.jpg"
+  },
+  "plage-playa-dominicus": {
+   "credit": "Aad Stolwijk, CC BY-SA 4.0, via Wikimedia Commons",
+   "titre": "File:Aad Stolwijk, Oranjestad; Rancho; misa San Francisco; Koningstraat; de la Sallestraat; Dominicanessenstraat; La Salle College; Sint Dominicus College; University of Aruba; ANA-DIG-COL-STOLWIJK-LUCHTF-VEL-576-08, Archivo Nacional Aruba.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Aad_Stolwijk,_Oranjestad;_Rancho;_misa_San_Francisco;_Koningstraat;_de_la_Sallestraat;_Dominicanessenstraat;_La_Salle_College;_Sint_Dominicus_College;_University_of_Aruba;_ANA-DIG-COL-STOLWIJK-LUCHTF-VEL-576-08,_Archivo_Nacional_Aruba.jpg",
+   "illustration": null,
+   "requete": "Playa Dominicus",
+   "fichier": "plage-playa-dominicus.jpg"
+  },
+  "site-whale-samana-baleines-a-bosse": {
+   "credit": "Farragutful, CC BY-SA 3.0, via Wikimedia Commons",
+   "titre": "File:Humpback skeleton, Samaná 02.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Humpback_skeleton,_Saman%C3%A1_02.JPG",
+   "illustration": null,
+   "requete": "Whale Samana Dominican Republic",
+   "fichier": "site-whale-samana-baleines-a-bosse.jpg"
+  },
+  "site-los-haitises-mangrove-et-grottes": {
+   "credit": "Starus, CC BY-SA 3.0, via Wikimedia Commons",
+   "titre": "File:Los Haitises - río.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Los_Haitises_-_r%C3%ADo.JPG",
+   "illustration": null,
+   "requete": "Los Haitises National Park mangrove",
+   "fichier": "site-los-haitises-mangrove-et-grottes.jpg"
+  },
+  "site-salto-el-limon": {
+   "credit": "Thetornado76, CC BY-SA 4.0, via Wikimedia Commons",
+   "titre": "File:Wasserfall El Limon.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Wasserfall_El_Limon.jpg",
+   "illustration": null,
+   "requete": "Salto El Limon waterfall",
+   "fichier": "site-salto-el-limon.jpg"
+  },
+  "site-alcazar-de-colon-zona-colonial": {
+   "credit": "Martin Falbisoner, CC BY-SA 4.0, via Wikimedia Commons",
+   "titre": "File:Santo Domingo - Alcazar de Colon 02.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Santo_Domingo_-_Alcazar_de_Colon_02.JPG",
+   "illustration": null,
+   "requete": "Alcazar de Colon Santo Domingo",
+   "fichier": "site-alcazar-de-colon-zona-colonial.jpg"
+  },
+  "site-los-tres-ojos": {
+   "credit": "Phyrexian, CC BY-SA 4.0, via Wikimedia Commons",
+   "titre": "File:Santo Domingo Este - Los Tres Ojos 0202.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Santo_Domingo_Este_-_Los_Tres_Ojos_0202.JPG",
+   "illustration": null,
+   "requete": "Los Tres Ojos Santo Domingo",
+   "fichier": "site-los-tres-ojos.jpg"
+  },
+  "site-cueva-de-las-maravillas": {
+   "credit": "Danu Widjajanto, CC BY-SA 4.0, via Wikimedia Commons",
+   "titre": "File:Cuevas de las Maravillas.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cuevas_de_las_Maravillas.jpg",
+   "illustration": null,
+   "requete": "Cueva de las Maravillas",
+   "fichier": "site-cueva-de-las-maravillas.jpg"
+  },
+  "site-isla-saona-captain-coco": {
+   "credit": "Melodygar, CC BY-SA 4.0, via Wikimedia Commons",
+   "titre": "File:Isla Saona II.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Isla_Saona_II.jpg",
+   "illustration": null,
+   "requete": "Isla Saona beach",
+   "fichier": "site-isla-saona-captain-coco.jpg"
+  },
+  "site-isla-catalina": {
+   "credit": "Roberto San Andrés, CC0, via Wikimedia Commons",
+   "titre": "File:Isla Santa Catalina island, Colombia.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Isla_Santa_Catalina_island,_Colombia.JPG",
+   "illustration": null,
+   "requete": "Isla Catalina",
+   "fichier": "site-isla-catalina.jpg"
+  },
+  "site-altos-de-chavon": {
+   "credit": "Andreas Volkmer, Public domain, via Wikimedia Commons",
+   "titre": "File:Altos de Chavon 1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Altos_de_Chavon_1.jpg",
+   "illustration": null,
+   "requete": "Altos de Chavon",
+   "fichier": "site-altos-de-chavon.jpg"
+  },
+  "site-cueva-padre-nuestro": {
+   "credit": "Максим Улитин, CC BY 3.0, via Wikimedia Commons",
+   "titre": "File:Bayahibe, Dominican Republic - panoramio (7).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bayahibe,_Dominican_Republic_-_panoramio_(7).jpg",
+   "illustration": "Bayahibe",
+   "requete": "Bayahibe beach Dominican Republic",
+   "fichier": "site-cueva-padre-nuestro.jpg"
+  },
+  "site-plaza-de-espana-plaza-de-la-hispanidad": {
+   "credit": "Mariordo (Mario Roberto Durán Ortiz), CC BY-SA 4.0, via Wikimedia Commons",
+   "titre": "File:CCSD Plaza España 07 2017 4671.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:CCSD_Plaza_Espa%C3%B1a_07_2017_4671.jpg",
+   "illustration": null,
+   "requete": "Plaza de Espana Santo Domingo",
+   "fichier": "site-plaza-de-espana-plaza-de-la-hispanidad.jpg"
+  },
+  "site-pueblo-de-los-pescadores": {
+   "credit": "DanSy, CC BY-SA 3.0, via Wikimedia Commons",
+   "titre": "File:Las Terrenas Nuevo Pueblo de los Pescadores.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Las_Terrenas_Nuevo_Pueblo_de_los_Pescadores.JPG",
+   "illustration": null,
+   "requete": "Pueblo de los Pescadores Las Terrenas",
+   "fichier": "site-pueblo-de-los-pescadores.jpg"
+  },
+  "site-coucher-de-soleil-sur-la-baie-de-bayahibe": {
+   "credit": "Repkhoff, CC BY-SA 4.0, via Wikimedia Commons",
+   "titre": "File:Ocaso en Bayahibe, República Dominicana.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ocaso_en_Bayahibe,_Rep%C3%BAblica_Dominicana.jpg",
+   "illustration": null,
+   "requete": "Bayahibe sunset",
+   "fichier": "site-coucher-de-soleil-sur-la-baie-de-bayahibe.jpg"
+  },
+  "hebergement-hotel-villa-colonial": {
+   "credit": "Agostino Brunias (1728 - 1796), Public domain, via Wikimedia Commons",
+   "titre": "File:Agostino Brunias - The linen market at Saint-Domingue, 1804.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Agostino_Brunias_-_The_linen_market_at_Saint-Domingue,_1804.png",
+   "illustration": "Saint-Domingue",
+   "requete": "Saint-Domingue",
+   "fichier": "hebergement-hotel-villa-colonial.jpg"
+  },
+  "hebergement-hodelpa-nicolas-de-ovando": {
+   "credit": "Émile Bayard / Émile Thomas, Public domain, via Wikimedia Commons",
+   "titre": "File:Révolte des noirs à Saint-Domingue, gravure d'Émile Thomas, XIXe siècle.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:R%C3%A9volte_des_noirs_%C3%A0_Saint-Domingue,_gravure_d%27%C3%89mile_Thomas,_XIXe_si%C3%A8cle.jpg",
+   "illustration": "Saint-Domingue",
+   "requete": "Saint-Domingue",
+   "fichier": "hebergement-hodelpa-nicolas-de-ovando.jpg"
+  },
+  "hebergement-hotel-alisei": {
+   "credit": "-wuppertaler, CC BY 4.0, via Wikimedia Commons",
+   "titre": "File:DOM Las Terrenas, Playa Las Terrenas 0010.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:DOM_Las_Terrenas,_Playa_Las_Terrenas_0010.jpg",
+   "illustration": "Las Terrenas",
+   "requete": "Las Terrenas beach Dominican Republic",
+   "fichier": "hebergement-hotel-alisei.jpg"
+  },
+  "hebergement-hotel-playa-colibri": {
+   "credit": "travelmag.com, CC BY 2.0, via Wikimedia Commons",
+   "titre": "File:Playa Bonita Beach, Las Terrenas, Samana Peninsula, Dominican Republic (52757385491).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Playa_Bonita_Beach,_Las_Terrenas,_Samana_Peninsula,_Dominican_Republic_(52757385491).jpg",
+   "illustration": "Las Terrenas",
+   "requete": "Las Terrenas beach Dominican Republic",
+   "fichier": "hebergement-hotel-playa-colibri.jpg"
+  },
+  "hebergement-hotel-playa-coson": {
+   "credit": "-wuppertaler, CC BY 4.0, via Wikimedia Commons",
+   "titre": "File:DOM Las Terrenas, Playa Las Terrenas 0016.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:DOM_Las_Terrenas,_Playa_Las_Terrenas_0016.jpg",
+   "illustration": "Las Terrenas",
+   "requete": "Las Terrenas beach Dominican Republic",
+   "fichier": "hebergement-hotel-playa-coson.jpg"
+  },
+  "hebergement-iberostar-selection-hacienda-dominicus": {
+   "credit": "Reinhard Link from Germany, CC BY-SA 2.0, via Wikimedia Commons",
+   "titre": "File:Dominican-Republic - Bayahibe (16203160814).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Dominican-Republic_-_Bayahibe_(16203160814).jpg",
+   "illustration": "Bayahibe",
+   "requete": "Bayahibe beach Dominican Republic",
+   "fichier": "hebergement-iberostar-selection-hacienda-dominicus.jpg"
+  },
+  "hebergement-hotel-catalonia-bayahibe": {
+   "credit": "Максим Улитин, CC BY 3.0, via Wikimedia Commons",
+   "titre": "File:Bayahibe, Dominican Republic - panoramio (4).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bayahibe,_Dominican_Republic_-_panoramio_(4).jpg",
+   "illustration": "Bayahibe",
+   "requete": "Bayahibe beach Dominican Republic",
+   "fichier": "hebergement-hotel-catalonia-bayahibe.jpg"
+  },
+  "hebergement-location-a-las-terrenas": {
+   "credit": "UR3IRS, CC BY-SA 3.0, via Wikimedia Commons",
+   "titre": "File:Las-Terrenas.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Las-Terrenas.jpg",
+   "illustration": null,
+   "requete": "Las Terrenas",
+   "fichier": "hebergement-location-a-las-terrenas.jpg"
+  },
+  "hebergement-location-a-bayahibe": {
+   "credit": "Cochoncarlos, CC BY-SA 4.0, via Wikimedia Commons",
+   "titre": "File:Atardecer bayahibe.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Atardecer_bayahibe.jpg",
+   "illustration": null,
+   "requete": "Bayahibe",
+   "fichier": "hebergement-location-a-bayahibe.jpg"
+  },
+  "restaurant-jalao": {
+   "credit": "Isisurania, CC BY-SA 4.0, via Wikimedia Commons",
+   "titre": "File:Jalao.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jalao.jpg",
+   "illustration": null,
+   "requete": "Jalao Dominican Republic",
+   "fichier": "restaurant-jalao.jpg"
+  },
+  "restaurant-isla-bar-restaurant-chef-gary": {
+   "credit": "-wuppertaler, CC BY 4.0, via Wikimedia Commons",
+   "titre": "File:DOM Las Terrenas, Playa Las Terrenas 0022.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:DOM_Las_Terrenas,_Playa_Las_Terrenas_0022.jpg",
+   "illustration": "Las Terrenas",
+   "requete": "Las Terrenas beach Dominican Republic",
+   "fichier": "restaurant-isla-bar-restaurant-chef-gary.jpg"
+  },
+  "restaurant-mare-di-gioia": {
+   "credit": "-wuppertaler, CC BY 4.0, via Wikimedia Commons",
+   "titre": "File:DOM Las Terrenas, Playa Las Terrenas 0054.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:DOM_Las_Terrenas,_Playa_Las_Terrenas_0054.jpg",
+   "illustration": "Las Terrenas",
+   "requete": "Las Terrenas beach Dominican Republic",
+   "fichier": "restaurant-mare-di-gioia.jpg"
+  },
+  "restaurant-manda-popy": {
+   "credit": "-wuppertaler, CC BY 4.0, via Wikimedia Commons",
+   "titre": "File:DOM Las Terrenas, Playa Las Terrenas 0050.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:DOM_Las_Terrenas,_Playa_Las_Terrenas_0050.jpg",
+   "illustration": "Las Terrenas",
+   "requete": "Las Terrenas beach Dominican Republic",
+   "fichier": "restaurant-manda-popy.jpg"
+  },
+  "restaurant-restaurant-luis-coson": {
+   "credit": "-wuppertaler, CC BY 4.0, via Wikimedia Commons",
+   "titre": "File:DOM Las Terrenas, Playa Las Terrenas 0046.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:DOM_Las_Terrenas,_Playa_Las_Terrenas_0046.jpg",
+   "illustration": "Las Terrenas",
+   "requete": "Las Terrenas beach Dominican Republic",
+   "fichier": "restaurant-restaurant-luis-coson.jpg"
+  },
+  "restaurant-santa-bahia-kitchen-bar": {
+   "credit": "Danu Widjajanto, CC BY-SA 4.0, via Wikimedia Commons",
+   "titre": "File:Playa Madama Samaná Peninsula.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Playa_Madama_Saman%C3%A1_Peninsula.jpg",
+   "illustration": "Samaná",
+   "requete": "Samaná beach Dominican Republic",
+   "fichier": "restaurant-santa-bahia-kitchen-bar.jpg"
+  },
+  "restaurant-navegantes-resto-bar": {
+   "credit": "Максим Улитин, CC BY 3.0, via Wikimedia Commons",
+   "titre": "File:Bayahibe, Dominican Republic - panoramio (6).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bayahibe,_Dominican_Republic_-_panoramio_(6).jpg",
+   "illustration": "Bayahibe",
+   "requete": "Bayahibe beach Dominican Republic",
+   "fichier": "restaurant-navegantes-resto-bar.jpg"
+  },
+  "restaurant-kukka-beach-restaurant": {
+   "credit": "Максим Улитин, CC BY 3.0, via Wikimedia Commons",
+   "titre": "File:Bayahibe, Dominican Republic - panoramio (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bayahibe,_Dominican_Republic_-_panoramio_(2).jpg",
+   "illustration": "Bayahibe",
+   "requete": "Bayahibe beach Dominican Republic",
+   "fichier": "restaurant-kukka-beach-restaurant.jpg"
+  },
+  "restaurant-tracadero-restaurant": {
+   "credit": "Mariordo (Mario Roberto Durán Ortiz), CC BY-SA 4.0, via Wikimedia Commons",
+   "titre": "File:Bayahibe 09 2018 0501.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bayahibe_09_2018_0501.jpg",
+   "illustration": "Bayahibe",
+   "requete": "Bayahibe beach Dominican Republic",
+   "fichier": "restaurant-tracadero-restaurant.jpg"
+  },
+  "plat-la-bandera": {
+   "credit": "Asalas03, CC BY-SA 4.0, via Wikimedia Commons",
+   "titre": "File:BanderaDominicana01.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:BanderaDominicana01.jpg",
+   "illustration": null,
+   "requete": "Dominican rice and beans",
+   "fichier": "plat-la-bandera.jpg"
+  },
+  "plat-pescado-con-coco": {
+   "credit": "Midori, CC BY 3.0, via Wikimedia Commons",
+   "titre": "File:Katupat Kandangan in Kandangan.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Katupat_Kandangan_in_Kandangan.JPG",
+   "illustration": null,
+   "requete": "fish in coconut sauce",
+   "fichier": "plat-pescado-con-coco.jpg"
+  },
+  "plat-sancocho": {
+   "credit": "Jdvillalobos, CC BY-SA 4.0, via Wikimedia Commons",
+   "titre": "File:Sancocho-hueso.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Sancocho-hueso.JPG",
+   "illustration": null,
+   "requete": "Sancocho",
+   "fichier": "plat-sancocho.jpg"
+  },
+  "plat-mangu": {
+   "credit": "Ll1324, CC0, via Wikimedia Commons",
+   "titre": "File:Dominican Mangu.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Dominican_Mangu.jpg",
+   "illustration": null,
+   "requete": "Mangu Dominican",
+   "fichier": "plat-mangu.jpg"
+  },
+  "plat-tostones": {
+   "credit": "Jdvillalobos, CC BY-SA 3.0, via Wikimedia Commons",
+   "titre": "File:Patacones.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Patacones.JPG",
+   "illustration": null,
+   "requete": "Tostones",
+   "fichier": "plat-tostones.jpg"
+  },
+  "plat-habichuelas-con-dulce": {
+   "credit": "LittleT889, CC BY-SA 4.0, via Wikimedia Commons",
+   "titre": "File:Habichuelas con dulce.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Habichuelas_con_dulce.jpg",
+   "illustration": null,
+   "requete": "Habichuelas con dulce",
+   "fichier": "plat-habichuelas-con-dulce.jpg"
+  },
+  "plat-chicharron": {
+   "credit": "Estevoaei, CC BY-SA 4.0, via Wikimedia Commons",
+   "titre": "File:Chicharrón en concerto.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Chicharr%C3%B3n_en_concerto.jpg",
+   "illustration": null,
+   "requete": "Chicharrón",
+   "fichier": "plat-chicharron.jpg"
+  },
+  "base-saint-domingue-2-nuits": {
+   "credit": "https://www.flickr.com/photos/luilui01/, CC BY 2.0, via Wikimedia Commons",
+   "titre": "File:Zona Colonial - Santo Domingo, Dominican Republic.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zona_Colonial_-_Santo_Domingo,_Dominican_Republic.jpg",
+   "illustration": null,
+   "requete": "Zona Colonial Santo Domingo street",
+   "fichier": "base-saint-domingue-2-nuits.jpg"
+  },
+  "base-las-terrenas-6-nuits": {
+   "credit": "Stattgiraffe, CC BY-SA 4.0, via Wikimedia Commons",
+   "titre": "File:Palme Strand Dominikanische Republik.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Palme_Strand_Dominikanische_Republik.jpg",
+   "illustration": null,
+   "requete": "Las Terrenas beach palms",
+   "fichier": "base-las-terrenas-6-nuits.jpg"
+  }
+ },
+ "manquants": [
+  "restaurant-d-comer-colonial",
+  "restaurant-buche-perico",
+  "plat-morir-sonando",
+  "base-bayahibe-6-nuits"
+ ],
+ "videos": {
+  "general-0": {
+   "url": "https://www.youtube.com/watch?v=UIaoxzWmuB8",
+   "titre": "12 Essential DOMINICAN REPUBLIC TRAVEL Tips - Watch Before You Go!",
+   "chaine": "Jamie Gruber",
+   "duree": 1707,
+   "vues": 224438
+  },
+  "general-1": {
+   "url": "https://www.youtube.com/watch?v=cg3rzJybvSs",
+   "titre": "Driving in Dominican Republic is CRAZY! - BEAUTIFUL Road Trip from Las Terrenas to Cabarete 😍",
+   "chaine": "The Endless Adventure",
+   "duree": 903,
+   "vues": 78381
+  },
+  "plage-playa-rincon": {
+   "url": "https://www.youtube.com/watch?v=T8Y-cQKFvIs",
+   "titre": "Playa Rincon Beach Caño Frio Samana  Dominican Republic",
+   "chaine": "Travel Droner",
+   "duree": 414,
+   "vues": 89440
+  },
+  "site-whale-samana-baleines-a-bosse": {
+   "url": "https://www.youtube.com/watch?v=qhK9ZiivTyo",
+   "titre": "A humpback whale jumps in front of the boat! Whale watching, Samana bay, Dominican Republic",
+   "chaine": "JDE photo",
+   "duree": 197,
+   "vues": 114919
+  },
+  "site-los-haitises-mangrove-et-grottes": {
+   "url": "https://www.youtube.com/watch?v=i_rpoH9Ro0g",
+   "titre": "Los Haitises | The most incredible place in the Dominican Republic",
+   "chaine": "Chulo Wey TV",
+   "duree": 1757,
+   "vues": 257700
+  },
+  "site-alcazar-de-colon-zona-colonial": {
+   "url": "https://www.youtube.com/watch?v=WiKWzrQ_zpo",
+   "titre": "Top 10 Things To Do in Zona Colonial, Santo Domingo (Dominican Republic Travel)",
+   "chaine": "Jordy Meets World",
+   "duree": 576,
+   "vues": 10766
+  },
+  "site-cueva-de-las-maravillas": {
+   "url": "https://www.youtube.com/watch?v=qptL92UJh58",
+   "titre": "Cueva de las maravillas- Republica Dominicana",
+   "chaine": "GustaVlogTV",
+   "duree": 867,
+   "vues": 16398
+  },
+  "site-isla-saona-captain-coco": {
+   "url": "https://www.youtube.com/watch?v=QMtAukpCeQU",
+   "titre": "La otra CARA de Isla Saona🇩🇴 | MÁS allá del TURISMO🤔 @ViajandoconVero",
+   "chaine": "WilliamRamosTV",
+   "duree": 973,
+   "vues": 437824
+  }
+ }
+}
