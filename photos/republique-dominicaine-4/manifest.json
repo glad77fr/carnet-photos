@@ -1,0 +1,19 @@
+{
+ "_hash": "ed72b8042adc04fef638cdf253be163f69786b79",
+ "_demande": "1a657892de8091bb453d03ed35eb1a6d2316acdb",
+ "photos": {
+  "site-gelateria-noi": {
+   "credit": "DanSy, CC BY-SA 3.0, via Wikimedia Commons",
+   "titre": "File:Las Terrenas Principal.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Las_Terrenas_Principal.JPG",
+   "illustration": null,
+   "requete": "Las Terrenas street",
+   "fichier": "site-gelateria-noi.jpg"
+  }
+ },
+ "manquants": [
+  "site-cueva-padre-nuestro",
+  "plat-morir-sonando"
+ ],
+ "videos": {}
+}
