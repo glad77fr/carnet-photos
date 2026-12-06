@@ -1,0 +1,465 @@
+{
+ "_hash": "b6e70fd88cc17e1c627902b9f6f6352da6212d43",
+ "_demande": "4ed8331c29ba1066027ee3ef6c5aae80707eaab9",
+ "photos": {
+  "plage-playa-hermosa": {
+   "credit": "Guacamolio, CC BY-SA 4.0, via Wikimedia Commons",
+   "titre": "File:Playa Hermosa Guanacaste Sunset.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Playa_Hermosa_Guanacaste_Sunset.jpg",
+   "illustration": null,
+   "requete": "Playa Hermosa Guanacaste",
+   "fichier": "plage-playa-hermosa.jpg"
+  },
+  "plage-playa-panama": {
+   "credit": "Kailash U, CC0, via Wikimedia Commons",
+   "titre": "File:Playa Panama Aerial Shot (259750835).jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:Playa_Panama_Aerial_Shot_(259750835).jpeg",
+   "illustration": null,
+   "requete": "Playa Panama Guanacaste",
+   "fichier": "plage-playa-panama.jpg"
+  },
+  "plage-playa-del-coco": {
+   "credit": "Elcocobeach, CC BY-SA 3.0, via Wikimedia Commons",
+   "titre": "File:New Marlin in Playas del Coco, Guanacaste, Costa Rica.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:New_Marlin_in_Playas_del_Coco,_Guanacaste,_Costa_Rica.JPG",
+   "illustration": null,
+   "requete": "Playas del Coco Costa Rica",
+   "fichier": "plage-playa-del-coco.jpg"
+  },
+  "plage-playa-ocotal": {
+   "credit": "Hiram Montiel Calder…, CC BY-SA 3.0, via Wikimedia Commons",
+   "titre": "File:Playa Ocotal - panoramio.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Playa_Ocotal_-_panoramio.jpg",
+   "illustration": null,
+   "requete": "Playa Ocotal",
+   "fichier": "plage-playa-ocotal.jpg"
+  },
+  "plage-playa-conchal": {
+   "credit": "Aymatth2, CC BY-SA 4.0, via Wikimedia Commons",
+   "titre": "File:Punta Conchal, Costa Rica.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Punta_Conchal,_Costa_Rica.JPG",
+   "illustration": null,
+   "requete": "Playa Conchal Costa Rica",
+   "fichier": "plage-playa-conchal.jpg"
+  },
+  "site-ponts-suspendus-de-mistico": {
+   "credit": "Rhododendrites, CC BY-SA 4.0, via Wikimedia Commons",
+   "titre": "File:Arenal volcano (70785p).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Arenal_volcano_(70785p).jpg",
+   "illustration": "Arenal",
+   "requete": "Arenal Costa Rica",
+   "fichier": "site-ponts-suspendus-de-mistico.jpg"
+  },
+  "site-sloth-s-territory": {
+   "credit": "Marimar Ortiz, CC BY 3.0, via Wikimedia Commons",
+   "titre": "File:Sloth In Costa Rica (262457409).jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sloth_In_Costa_Rica_(262457409).jpeg",
+   "illustration": null,
+   "requete": "sloth Costa Rica tree",
+   "fichier": "site-sloth-s-territory.jpg"
+  },
+  "site-el-choyin-la-riviere-chaude-gratuite": {
+   "credit": "Rhododendrites, CC BY-SA 4.0, via Wikimedia Commons",
+   "titre": "File:Arenal volcano (70785p) (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Arenal_volcano_(70785p)_(cropped).jpg",
+   "illustration": "Arenal",
+   "requete": "Arenal Costa Rica",
+   "fichier": "site-el-choyin-la-riviere-chaude-gratuite.jpg"
+  },
+  "site-north-fields-cafe-et-chocolat": {
+   "credit": "Bernard Gagnon, CC0, via Wikimedia Commons",
+   "titre": "File:Arenal Volcano 01.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Arenal_Volcano_01.jpg",
+   "illustration": "Arenal",
+   "requete": "Arenal Costa Rica",
+   "fichier": "site-north-fields-cafe-et-chocolat.jpg"
+  },
+  "site-mirador-el-silencio": {
+   "credit": "belemita@gmail.com, CC BY 3.0, via Wikimedia Commons",
+   "titre": "File:Arenal volcano from the northeast - Costa Rica - panoramio.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Arenal_volcano_from_the_northeast_-_Costa_Rica_-_panoramio.jpg",
+   "illustration": null,
+   "requete": "Arenal volcano lava field",
+   "fichier": "site-mirador-el-silencio.jpg"
+  },
+  "site-cascade-de-la-fortuna": {
+   "credit": "Bravodelnorte, CC BY-SA 4.0, via Wikimedia Commons",
+   "titre": "File:La Fortuna Waterfall in Alajuela province, Costa Rica.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:La_Fortuna_Waterfall_in_Alajuela_province,_Costa_Rica.jpg",
+   "illustration": null,
+   "requete": "La Fortuna waterfall Costa Rica",
+   "fichier": "site-cascade-de-la-fortuna.jpg"
+  },
+  "site-reserve-de-la-foret-de-nuages-de-monteverde": {
+   "credit": "European Union, Copernicus Sentinel-2, Attribution, via Wikimedia Commons",
+   "titre": "File:Monteverde Cloud Forest Reserve (Copernicus 2024-06-13).png",
+   "page": "https://commons.wikimedia.org/wiki/File:Monteverde_Cloud_Forest_Reserve_(Copernicus_2024-06-13).png",
+   "illustration": null,
+   "requete": "Monteverde cloud forest reserve",
+   "fichier": "site-reserve-de-la-foret-de-nuages-de-monteverde.jpg"
+  },
+  "site-galerie-des-colibris": {
+   "credit": "Hanna5ilva, CC BY-SA 4.0, via Wikimedia Commons",
+   "titre": "File:Hummingbird Biodiversity in the Costa Rican Cloud Forest.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hummingbird_Biodiversity_in_the_Costa_Rican_Cloud_Forest.jpg",
+   "illustration": null,
+   "requete": "hummingbird Monteverde",
+   "fichier": "site-galerie-des-colibris.jpg"
+  },
+  "site-jardin-des-papillons-de-monteverde": {
+   "credit": "Armando Maynez from Lausanne, Switzerland, CC BY 2.0, via Wikimedia Commons",
+   "titre": "File:Morpho peleides wings closed (blue morpho butterfly) (3355325172).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Morpho_peleides_wings_closed_(blue_morpho_butterfly)_(3355325172).jpg",
+   "illustration": null,
+   "requete": "blue morpho butterfly Costa Rica",
+   "fichier": "site-jardin-des-papillons-de-monteverde.jpg"
+  },
+  "site-ponts-suspendus-de-selvatura": {
+   "credit": "Erebus555, CC BY-SA 3.0, via Wikimedia Commons",
+   "titre": "File:Monteverde, Costa Rica centre.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Monteverde,_Costa_Rica_centre.JPG",
+   "illustration": "Monteverde",
+   "requete": "Monteverde Costa Rica",
+   "fichier": "site-ponts-suspendus-de-selvatura.jpg"
+  },
+  "site-cascade-de-llanos-de-cortes": {
+   "credit": "Yricordel, CC BY-SA 3.0, via Wikimedia Commons",
+   "titre": "File:Llanos de Cortes.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Llanos_de_Cortes.JPG",
+   "illustration": null,
+   "requete": "Llanos de Cortes waterfall",
+   "fichier": "site-cascade-de-llanos-de-cortes.jpg"
+  },
+  "site-catamaran-marlin-del-rey": {
+   "credit": "Alicearias11, CC BY 4.0, via Wikimedia Commons",
+   "titre": "File:Playa Punta Manzanillo - Provincia de Guanacaste Costa Rica.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Playa_Punta_Manzanillo_-_Provincia_de_Guanacaste_Costa_Rica.jpg",
+   "illustration": "Guanacaste",
+   "requete": "Guanacaste beach Costa Rica",
+   "fichier": "site-catamaran-marlin-del-rey.jpg"
+  },
+  "site-palo-verde-en-bateau": {
+   "credit": "dog4aday, CC BY 2.0, via Wikimedia Commons",
+   "titre": "File:Roca Bruja - Guanacaste - Costa Rica.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Roca_Bruja_-_Guanacaste_-_Costa_Rica.jpg",
+   "illustration": "Guanacaste",
+   "requete": "Guanacaste beach Costa Rica",
+   "fichier": "site-palo-verde-en-bateau.jpg"
+  },
+  "site-potiers-de-guaitil": {
+   "credit": "User:Gabriel P Chacon, CC BY-SA 3.0, via Wikimedia Commons",
+   "titre": "File:Playa Carrillo, Guanacaste, Costa Rica..jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Playa_Carrillo,_Guanacaste,_Costa_Rica..jpg",
+   "illustration": "Guanacaste",
+   "requete": "Guanacaste beach Costa Rica",
+   "fichier": "site-potiers-de-guaitil.jpg"
+  },
+  "site-hacienda-guachipelin-rincon-de-la-vieja": {
+   "credit": "Mr.Solomonic, CC BY-SA 4.0, via Wikimedia Commons",
+   "titre": "File:Surfing in Playa Flamingo, Guanacaste, Costa Rica - 2011.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Surfing_in_Playa_Flamingo,_Guanacaste,_Costa_Rica_-_2011.JPG",
+   "illustration": "Guanacaste",
+   "requete": "Guanacaste beach Costa Rica",
+   "fichier": "site-hacienda-guachipelin-rincon-de-la-vieja.jpg"
+  },
+  "site-parc-central-de-la-fortuna": {
+   "credit": "Arturo Sotillo, CC BY-SA 2.0, via Wikimedia Commons",
+   "titre": "File:Iglesia, La Fortuna (2217689511).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Iglesia,_La_Fortuna_(2217689511).jpg",
+   "illustration": null,
+   "requete": "La Fortuna church Arenal",
+   "fichier": "site-parc-central-de-la-fortuna.jpg"
+  },
+  "site-visite-de-nuit-a-la-fortuna": {
+   "credit": "PINTofCARLING, CC BY-SA 4.0, via Wikimedia Commons",
+   "titre": "File:Red-eyed tree frog (Agalychnis callidryas).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Red-eyed_tree_frog_(Agalychnis_callidryas).jpg",
+   "illustration": null,
+   "requete": "red-eyed tree frog Costa Rica",
+   "fichier": "site-visite-de-nuit-a-la-fortuna.jpg"
+  },
+  "site-balade-de-nuit-kinkajou": {
+   "credit": "Unknown authorUnknown author, Public domain, via Wikimedia Commons",
+   "titre": "File:Kinkajou potos (Cercoleptes caudivolvulus) - Histoire naturelle des mammifères, avec l'indication de leurs moeurs, et de leurs rapports avec les arts, le commerce et l'agriculture - Volume 2 - Paul Gervais (1855).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kinkajou_potos_(Cercoleptes_caudivolvulus)_-_Histoire_naturelle_des_mammif%C3%A8res,_avec_l%27indication_de_leurs_moeurs,_et_de_leurs_rapports_avec_les_arts,_le_commerce_et_l%27agriculture_-_Volume_2_-_Paul_Gervais_(1855).jpg",
+   "illustration": null,
+   "requete": "kinkajou",
+   "fichier": "site-balade-de-nuit-kinkajou.jpg"
+  },
+  "site-front-de-mer-de-playas-del-coco": {
+   "credit": "LeonidasB, CC BY-SA 4.0, via Wikimedia Commons",
+   "titre": "File:Sunset Soccer at Playas del Coco.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sunset_Soccer_at_Playas_del_Coco.jpg",
+   "illustration": null,
+   "requete": "Playas del Coco sunset",
+   "fichier": "site-front-de-mer-de-playas-del-coco.jpg"
+  },
+  "hebergement-hotel-poco-a-poco": {
+   "credit": "PLAyLuXu, CC BY-SA 4.0, via Wikimedia Commons",
+   "titre": "File:Sunset in Monteverde, Costa Rica.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sunset_in_Monteverde,_Costa_Rica.jpg",
+   "illustration": "Monteverde",
+   "requete": "Monteverde Costa Rica",
+   "fichier": "hebergement-hotel-poco-a-poco.jpg"
+  },
+  "hebergement-monteverde-lodge": {
+   "credit": "Matthias Bethke, CC BY-SA 4.0, via Wikimedia Commons",
+   "titre": "File:2006-08-08 Brüllaffe mit Jungtier, Monteverde (Costa Rica).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2006-08-08_Br%C3%BCllaffe_mit_Jungtier,_Monteverde_(Costa_Rica).jpg",
+   "illustration": "Monteverde",
+   "requete": "Monteverde Costa Rica",
+   "fichier": "hebergement-monteverde-lodge.jpg"
+  },
+  "hebergement-hotel-belmar": {
+   "credit": "apater, CC BY-SA 3.0, via Wikimedia Commons",
+   "titre": "File:Alberca, Hotel Belmar - panoramio.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Alberca,_Hotel_Belmar_-_panoramio.jpg",
+   "illustration": null,
+   "requete": "Hotel Belmar Costa Rica",
+   "fichier": "hebergement-hotel-belmar.jpg"
+  },
+  "hebergement-location-a-la-fortuna": {
+   "credit": "Rhododendrites, CC BY-SA 4.0, via Wikimedia Commons",
+   "titre": "File:Arenal Volcano (70602).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Arenal_Volcano_(70602).jpg",
+   "illustration": null,
+   "requete": "Arenal volcano",
+   "fichier": "hebergement-location-a-la-fortuna.jpg"
+  },
+  "hebergement-location-a-playa-hermosa": {
+   "credit": "Adam Jones from Kelowna, BC, Canada, CC BY-SA 2.0, via Wikimedia Commons",
+   "titre": "File:Boys on Beach - Playa Hermosa - Near Jaco - Costa Rica (8484262162).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Boys_on_Beach_-_Playa_Hermosa_-_Near_Jaco_-_Costa_Rica_(8484262162).jpg",
+   "illustration": null,
+   "requete": "Playa Hermosa Guanacaste",
+   "fichier": "hebergement-location-a-playa-hermosa.jpg"
+  },
+  "restaurant-el-fogoncito": {
+   "credit": "City Foodsters, CC BY 2.0, via Wikimedia Commons",
+   "titre": "File:El Fogoncito 3.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:El_Fogoncito_3.jpg",
+   "illustration": null,
+   "requete": "El Fogoncito",
+   "fichier": "restaurant-el-fogoncito.jpg"
+  },
+  "restaurant-lava-lounge": {
+   "credit": "Jaggery, CC BY-SA 2.0, via Wikimedia Commons",
+   "titre": "File:Lava Lounge, Swansea - geograph.org.uk - 3919099.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lava_Lounge,_Swansea_-_geograph.org.uk_-_3919099.jpg",
+   "illustration": null,
+   "requete": "Lava Lounge",
+   "fichier": "restaurant-lava-lounge.jpg"
+  },
+  "restaurant-soda-la-amistad": {
+   "credit": "dave massie, CC BY 2.0, via Wikimedia Commons",
+   "titre": "File:Monteverde, Costa Rica.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Monteverde,_Costa_Rica.jpg",
+   "illustration": "Monteverde",
+   "requete": "Monteverde Costa Rica",
+   "fichier": "restaurant-soda-la-amistad.jpg"
+  },
+  "restaurant-restaurante-sabor-tico": {
+   "credit": "Cephas, CC BY-SA 4.0, via Wikimedia Commons",
+   "titre": "File:Monteverde Reserve Costa Rica 02.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Monteverde_Reserve_Costa_Rica_02.jpg",
+   "illustration": "Monteverde",
+   "requete": "Monteverde Costa Rica",
+   "fichier": "restaurant-restaurante-sabor-tico.jpg"
+  },
+  "restaurant-taco-taco": {
+   "credit": "Khaled, CC BY-SA 4.0, via Wikimedia Commons",
+   "titre": "File:Taco taco by khaled.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Taco_taco_by_khaled.jpg",
+   "illustration": null,
+   "requete": "Taco Taco",
+   "fichier": "restaurant-taco-taco.jpg"
+  },
+  "restaurant-ginger": {
+   "credit": "Steffen Bauer (www.saatpilot.de), CC BY 4.0, via Wikimedia Commons",
+   "titre": "File:Zingiber officinale (ginger), ginger clump with leafy stems and a pale rhizome visible at the soil surface (SaatPilot).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zingiber_officinale_(ginger),_ginger_clump_with_leafy_stems_and_a_pale_rhizome_visible_at_the_soil_surface_(SaatPilot).jpg",
+   "illustration": null,
+   "requete": "Ginger",
+   "fichier": "restaurant-ginger.jpg"
+  },
+  "plat-gallo-pinto": {
+   "credit": "C T Johansson, CC BY 3.0, via Wikimedia Commons",
+   "titre": "File:Gallo pinto-IMG 0672.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Gallo_pinto-IMG_0672.JPG",
+   "illustration": null,
+   "requete": "gallo pinto Costa Rica",
+   "fichier": "plat-gallo-pinto.jpg"
+  },
+  "plat-casado": {
+   "credit": "Grendelkhan, CC BY-SA 4.0, via Wikimedia Commons",
+   "titre": "File:Vegetarian casado at Restaurante La Amistad, Alajuela.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Vegetarian_casado_at_Restaurante_La_Amistad,_Alajuela.jpg",
+   "illustration": null,
+   "requete": "casado Costa Rica",
+   "fichier": "plat-casado.jpg"
+  },
+  "plat-chifrijo": {
+   "credit": "Aleat88, CC BY-SA 4.0, via Wikimedia Commons",
+   "titre": "File:Chifrijo tico.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Chifrijo_tico.jpg",
+   "illustration": null,
+   "requete": "chifrijo",
+   "fichier": "plat-chifrijo.jpg"
+  },
+  "plat-olla-de-carne": {
+   "credit": "Aleat88, CC BY-SA 4.0, via Wikimedia Commons",
+   "titre": "File:Olla de carne 1.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Olla_de_carne_1.png",
+   "illustration": null,
+   "requete": "olla de carne Costa Rica",
+   "fichier": "plat-olla-de-carne.jpg"
+  },
+  "plat-ceviche-tico": {
+   "credit": "Rodtico21, CC BY-SA 4.0, via Wikimedia Commons",
+   "titre": "File:Ceviche de pianguas. Puntarenas.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ceviche_de_pianguas._Puntarenas.jpg",
+   "illustration": null,
+   "requete": "ceviche Costa Rica",
+   "fichier": "plat-ceviche-tico.jpg"
+  },
+  "plat-patacones": {
+   "credit": "Jdvillalobos, CC BY-SA 3.0, via Wikimedia Commons",
+   "titre": "File:Patacones.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Patacones.JPG",
+   "illustration": null,
+   "requete": "patacones",
+   "fichier": "plat-patacones.jpg"
+  },
+  "plat-refrescos-naturales": {
+   "credit": "Dinesh Valke from Thane, India, CC BY-SA 2.0, via Wikimedia Commons",
+   "titre": "File:Cornichon des Indes (505612189).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cornichon_des_Indes_(505612189).jpg",
+   "illustration": null,
+   "requete": "fruit juice Costa Rica",
+   "fichier": "plat-refrescos-naturales.jpg"
+  },
+  "plat-churchill": {
+   "credit": "Miguel Covarrubias, Public domain, via Wikimedia Commons",
+   "titre": "File:The United Nations, for war and for peace (1942).png",
+   "page": "https://commons.wikimedia.org/wiki/File:The_United_Nations,_for_war_and_for_peace_(1942).png",
+   "illustration": null,
+   "requete": "Churchill Costa Rica",
+   "fichier": "plat-churchill.jpg"
+  },
+  "base-alajuela-1-1-nuits": {
+   "credit": "Charles J. Sharp, CC BY-SA 4.0, via Wikimedia Commons",
+   "titre": "File:Costa Rican skipper (Halotus rica).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Costa_Rican_skipper_(Halotus_rica).jpg",
+   "illustration": null,
+   "requete": "Alajuela Costa Rica",
+   "fichier": "base-alajuela-1-1-nuits.jpg"
+  },
+  "base-la-fortuna-arenal-3-nuits": {
+   "credit": "Bernard Gagnon, CC0, via Wikimedia Commons",
+   "titre": "File:Arenal Volcano 02.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Arenal_Volcano_02.jpg",
+   "illustration": null,
+   "requete": "Arenal volcano La Fortuna",
+   "fichier": "base-la-fortuna-arenal-3-nuits.jpg"
+  },
+  "base-monteverde-2-nuits": {
+   "credit": "Haakon S. Krohn, CC BY-SA 3.0, via Wikimedia Commons",
+   "titre": "File:Monteverde bosque.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Monteverde_bosque.jpg",
+   "illustration": null,
+   "requete": "Monteverde cloud forest",
+   "fichier": "base-monteverde-2-nuits.jpg"
+  },
+  "base-playa-hermosa-guanacaste-6-nuits": {
+   "credit": "Bernard Gagnon, CC0, via Wikimedia Commons",
+   "titre": "File:Cráter Playa Hermosa 01.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cr%C3%A1ter_Playa_Hermosa_01.jpg",
+   "illustration": null,
+   "requete": "Playa Hermosa Guanacaste",
+   "fichier": "base-playa-hermosa-guanacaste-6-nuits.jpg"
+  }
+ },
+ "manquants": [
+  "hebergement-hotel-brillasol",
+  "hebergement-edward-y-familia-inn",
+  "hebergement-arenal-montechiari",
+  "hebergement-hotel-lomas-del-volcan",
+  "hebergement-arenal-manoa-hot-springs",
+  "hebergement-hotel-bosque-del-mar",
+  "hebergement-hotel-y-villas-huetares",
+  "hebergement-villas-sol",
+  "restaurant-la-casona-de-dona-julia",
+  "restaurant-soda-viquez",
+  "restaurant-soda-la-hormiga",
+  "restaurant-roberto-s",
+  "restaurant-pescado-loco",
+  "restaurant-soda-hermosa-nacazcol",
+  "restaurant-father-rooster-s",
+  "restaurant-soda-brasilito"
+ ],
+ "videos": {
+  "general-0": {
+   "url": "https://www.youtube.com/watch?v=xi0EP4UwjqI",
+   "titre": "ULTIMATE 1 Week Itinerary in Costa Rica | Perfect 7 Day Travel Guide 2025",
+   "chaine": "Emma Terra",
+   "duree": 2030,
+   "vues": 97306
+  },
+  "general-1": {
+   "url": "https://www.youtube.com/watch?v=F4JJ00TqPdw",
+   "titre": "5 Tricks to Renting a Car in Costa Rica",
+   "chaine": "Finding Mangos | Costa Rica",
+   "duree": 555,
+   "vues": 36406
+  },
+  "plage-playa-hermosa": {
+   "url": "https://www.youtube.com/watch?v=fhXgnPdov7Y",
+   "titre": "Playa Hermosa Costa Rica Tour 🇨🇷",
+   "chaine": "SilverTurtle65",
+   "duree": 890,
+   "vues": 19402
+  },
+  "plage-playa-conchal": {
+   "url": "https://www.youtube.com/watch?v=Qbd2dNSA0dQ",
+   "titre": "Costa Rica Travel Guide | Playas del Coco, Tamarindo, Flamingo, Playa Conchal & MORE! (Guanacaste)",
+   "chaine": "Sammy and Tommy",
+   "duree": 1718,
+   "vues": 104772
+  },
+  "site-ponts-suspendus-de-mistico": {
+   "url": "https://www.youtube.com/watch?v=cYLmTS0Bv1Y",
+   "titre": "Mistico Hanging Bridges Tour MUST-KNOW TIPS | La Fortuna, Costa Rica",
+   "chaine": "",
+   "duree": 722,
+   "vues": 0
+  },
+  "site-sloth-s-territory": {
+   "url": "https://www.youtube.com/watch?v=Ngrn6Wd_gSc",
+   "titre": "La Fortuna Sloth Tour, Costa Rica",
+   "chaine": "Mytanfeet Costa Rica Travel",
+   "duree": 156,
+   "vues": 14365
+  },
+  "site-reserve-de-la-foret-de-nuages-de-monteverde": {
+   "url": "https://www.youtube.com/watch?v=a2GApKZwUUI",
+   "titre": "Top 8 of Monteverde in 5 minutes (Quick and to the point) - Costa Rica Travel Guide 4K",
+   "chaine": "Salt Travel Co (STCo)",
+   "duree": 339,
+   "vues": 56042
+  },
+  "site-palo-verde-en-bateau": {
+   "url": "https://www.youtube.com/watch?v=cAKTs_aqd1U",
+   "titre": "Palo Verde River Boat Tour in Guanacaste, Costa Rica 🐊 🐒",
+   "chaine": "",
+   "duree": 153,
+   "vues": 0
+  },
+  "site-hacienda-guachipelin-rincon-de-la-vieja": {
+   "url": "https://www.youtube.com/watch?v=UUJptCQyafk",
+   "titre": "Rincon de la Vieja Adventure Pass 2027 🇨🇷 ",
+   "chaine": "Rincon de la Vieja Costa Rica",
+   "duree": 419,
+   "vues": 728702
+  }
+ }
+}
