@@ -1,0 +1,53 @@
+{
+ "_hash": "bf1da6c3850b8a248da758b81f96aa75d2dd7971",
+ "_demande": "4f0ec7045a25d95dd9f91ceb039ec2a679e7d158",
+ "photos": {
+  "jameos": {
+   "credit": "Edmundo Sáez, CC BY-SA 4.0, via Wikimedia Commons",
+   "titre": "File:Ornamental pool in Jameos del Agua.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ornamental_pool_in_Jameos_del_Agua.jpg",
+   "illustration": null,
+   "requete": "Jameos del Agua pool",
+   "fichier": "jameos.jpg"
+  },
+  "nublo": {
+   "credit": "Victor R. Ruiz from Arinaga, Canary Islands, Spain, CC BY 2.0, via Wikimedia Commons",
+   "titre": "File:La Ventana del Nublo - WLE Spain 2015.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:La_Ventana_del_Nublo_-_WLE_Spain_2015.jpg",
+   "illustration": null,
+   "requete": "Roque Nublo monolith",
+   "fichier": "nublo.jpg"
+  },
+  "vegueta": {
+   "credit": "Bengt Nyman, CC BY-SA 4.0, via Wikimedia Commons",
+   "titre": "File:Vegueta 2016 02.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Vegueta_2016_02.jpg",
+   "illustration": null,
+   "requete": "Vegueta Las Palmas street",
+   "fichier": "vegueta.jpg"
+  },
+  "orotava": {
+   "credit": "Cayambe, CC BY-SA 4.0, via Wikimedia Commons",
+   "titre": "File:Tenerife, Valle de la Orotava from El Lance 2023a.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tenerife,_Valle_de_la_Orotava_from_El_Lance_2023a.jpg",
+   "illustration": null,
+   "requete": "La Orotava Tenerife view",
+   "fichier": "orotava.jpg"
+  },
+  "cinchado": {
+   "credit": "Thomas Wolf, www.foto-tw.de, CC BY-SA 3.0 de, via Wikimedia Commons",
+   "titre": "File:Roque Cinchado mit Teide.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Roque_Cinchado_mit_Teide.jpg",
+   "illustration": null,
+   "requete": "Roque Cinchado Teide",
+   "fichier": "cinchado.jpg"
+  }
+ },
+ "manquants": [
+  "papagayo",
+  "teguise",
+  "abrigos",
+  "queso"
+ ],
+ "videos": {}
+}
