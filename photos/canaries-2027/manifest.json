@@ -1,0 +1,425 @@
+{
+ "_hash": "f73177c22d2e9a7560187a49b7257d2c38c240f4",
+ "_demande": "e86a652f59aa4411d4ee1bd080410ea8494170f0",
+ "photos": {
+  "plage-playa-del-duque": {
+   "credit": "-wuppertaler, CC BY 4.0, via Wikimedia Commons",
+   "titre": "File:ESP Tenerife, Adeje, Costa Adeje, Playa del Duque 0002.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:ESP_Tenerife,_Adeje,_Costa_Adeje,_Playa_del_Duque_0002.jpg",
+   "illustration": null,
+   "requete": "Playa del Duque Costa Adeje",
+   "fichier": "plage-playa-del-duque.jpg"
+  },
+  "plage-las-teresitas": {
+   "credit": "CARLOS TEIXIDOR CADENAS, CC BY 4.0, via Wikimedia Commons",
+   "titre": "File:La playa de Las Teresitas, en la isla de Tenerife. España. Spain.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:La_playa_de_Las_Teresitas,_en_la_isla_de_Tenerife._Espa%C3%B1a._Spain.jpg",
+   "illustration": null,
+   "requete": "Playa de las Teresitas",
+   "fichier": "plage-las-teresitas.jpg"
+  },
+  "plage-papagayo": {
+   "credit": "Wiki05, CC0, via Wikimedia Commons",
+   "titre": "File:Papagayo-Strände, Luftbild.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Papagayo-Str%C3%A4nde,_Luftbild.JPG",
+   "illustration": null,
+   "requete": "Playa de Papagayo Lanzarote",
+   "fichier": "plage-papagayo.jpg"
+  },
+  "plage-playa-flamingo": {
+   "credit": "Frank Vincentz, CC BY-SA 3.0, via Wikimedia Commons",
+   "titre": "File:Yaiza Playa Blanca - Avenida Maritima - Playa Flamingo 04 ies.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Yaiza_Playa_Blanca_-_Avenida_Maritima_-_Playa_Flamingo_04_ies.jpg",
+   "illustration": null,
+   "requete": "Playa Flamingo Lanzarote",
+   "fichier": "plage-playa-flamingo.jpg"
+  },
+  "plage-famara": {
+   "credit": "Chmee2, CC BY-SA 3.0, via Wikimedia Commons",
+   "titre": "File:Playa de Famara on Lanzarote, June 2013 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Playa_de_Famara_on_Lanzarote,_June_2013_(2).jpg",
+   "illustration": null,
+   "requete": "Playa de Famara",
+   "fichier": "plage-famara.jpg"
+  },
+  "plage-amadores": {
+   "credit": "Felix König, CC BY-SA 3.0, via Wikimedia Commons",
+   "titre": "File:Playa de los Amadores 2010.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Playa_de_los_Amadores_2010.JPG",
+   "illustration": null,
+   "requete": "Playa de Amadores Gran Canaria",
+   "fichier": "plage-amadores.jpg"
+  },
+  "plage-puerto-de-mogan": {
+   "credit": "Martin Falbisoner, CC BY-SA 4.0, via Wikimedia Commons",
+   "titre": "File:Puerto de Mogán, May 2018 -02.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Puerto_de_Mog%C3%A1n,_May_2018_-02.jpg",
+   "illustration": null,
+   "requete": "Puerto de Mogán",
+   "fichier": "plage-puerto-de-mogan.jpg"
+  },
+  "plage-las-canteras": {
+   "credit": "Nicolas Vigier, CC0, via Wikimedia Commons",
+   "titre": "File:Playa de las Canteras, Las Palmas de Gran Canaria - 51605256627.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Playa_de_las_Canteras,_Las_Palmas_de_Gran_Canaria_-_51605256627.jpg",
+   "illustration": null,
+   "requete": "Playa de Las Canteras",
+   "fichier": "plage-las-canteras.jpg"
+  },
+  "site-roques-de-garcia": {
+   "credit": "Thomas Wolf, www.foto-tw.de, CC BY-SA 3.0 de, via Wikimedia Commons",
+   "titre": "File:Caldera Las Cañadas mit Roques de García und TF-21.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Caldera_Las_Ca%C3%B1adas_mit_Roques_de_Garc%C3%ADa_und_TF-21.jpg",
+   "illustration": null,
+   "requete": "Roques de García Teide",
+   "fichier": "site-roques-de-garcia.jpg"
+  },
+  "site-baleines-et-dauphins": {
+   "credit": "Cayambe, CC BY-SA 3.0, via Wikimedia Commons",
+   "titre": "File:Globicephala macrorhynchus Tenerife 2012.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Globicephala_macrorhynchus_Tenerife_2012.jpg",
+   "illustration": null,
+   "requete": "pilot whale Tenerife",
+   "fichier": "site-baleines-et-dauphins.jpg"
+  },
+  "site-siam-park": {
+   "credit": "Wouter Hagens, CC BY-SA 4.0, via Wikimedia Commons",
+   "titre": "File:A0455 Tenerife, Siam Park aerial view.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:A0455_Tenerife,_Siam_Park_aerial_view.jpg",
+   "illustration": null,
+   "requete": "Siam Park Tenerife",
+   "fichier": "site-siam-park.jpg"
+  },
+  "site-loro-parque": {
+   "credit": "H. Zell, CC BY-SA 3.0, via Wikimedia Commons",
+   "titre": "File:Orcinus orca - Loro Parque 01.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Orcinus_orca_-_Loro_Parque_01.jpg",
+   "illustration": null,
+   "requete": "Loro Parque Tenerife",
+   "fichier": "site-loro-parque.jpg"
+  },
+  "site-garachico": {
+   "credit": "Diego Delso, CC BY-SA 3.0, via Wikimedia Commons",
+   "titre": "File:Piscinas naturales, Garachico, Tenerife, España, 2012-12-13, DD 01.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Piscinas_naturales,_Garachico,_Tenerife,_Espa%C3%B1a,_2012-12-13,_DD_01.jpg",
+   "illustration": null,
+   "requete": "Garachico El Caletón",
+   "fichier": "site-garachico.jpg"
+  },
+  "site-los-gigantes": {
+   "credit": "Diego Delso, CC BY-SA 3.0, via Wikimedia Commons",
+   "titre": "File:Los Gigantes, Tenerife, España, 2012-12-16, DD 10.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Los_Gigantes,_Tenerife,_Espa%C3%B1a,_2012-12-16,_DD_10.jpg",
+   "illustration": null,
+   "requete": "Acantilados de Los Gigantes",
+   "fichier": "site-los-gigantes.jpg"
+  },
+  "site-timanfaya": {
+   "credit": "Luis Miguel Bugallo Sánchez (Lmbuga), CC BY-SA 3.0, via Wikimedia Commons",
+   "titre": "File:Timanfaya- Lanzarote- Illas Canarias- Spain-T20.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Timanfaya-_Lanzarote-_Illas_Canarias-_Spain-T20.jpg",
+   "illustration": null,
+   "requete": "Timanfaya National Park Lanzarote",
+   "fichier": "site-timanfaya.jpg"
+  },
+  "site-cueva-de-los-verdes": {
+   "credit": "H. Zell, CC BY-SA 3.0, via Wikimedia Commons",
+   "titre": "File:Cueva de los Verdes - Lanzarote 02.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cueva_de_los_Verdes_-_Lanzarote_02.jpg",
+   "illustration": null,
+   "requete": "Cueva de los Verdes",
+   "fichier": "site-cueva-de-los-verdes.jpg"
+  },
+  "site-jameos-del-agua": {
+   "credit": "H. Zell, CC BY-SA 3.0, via Wikimedia Commons",
+   "titre": "File:Jameos del Agua - Lanzarote -01.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jameos_del_Agua_-_Lanzarote_-01.jpg",
+   "illustration": null,
+   "requete": "Jameos del Agua",
+   "fichier": "site-jameos-del-agua.jpg"
+  },
+  "site-la-graciosa": {
+   "credit": "DadeTF, CC BY-SA 3.0, via Wikimedia Commons",
+   "titre": "File:Playas Lajita y Francesa.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Playas_Lajita_y_Francesa.JPG",
+   "illustration": null,
+   "requete": "La Graciosa Playa Francesa",
+   "fichier": "site-la-graciosa.jpg"
+  },
+  "site-rancho-texas": {
+   "credit": "Luis Miguel Bugallo Sánchez (Lmbuga), CC BY-SA 3.0, via Wikimedia Commons",
+   "titre": "File:Crocodylus niloticus - Rancho Texas Park - Tías - Lanzarote -PC15.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Crocodylus_niloticus_-_Rancho_Texas_Park_-_T%C3%ADas_-_Lanzarote_-PC15.jpg",
+   "illustration": null,
+   "requete": "Rancho Texas Lanzarote",
+   "fichier": "site-rancho-texas.jpg"
+  },
+  "site-charco-verde": {
+   "credit": "Jorge Franganillo, CC BY 2.0, via Wikimedia Commons",
+   "titre": "File:Lanzarote- Charco de los Clicos (Charco Verde) -.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lanzarote-_Charco_de_los_Clicos_(Charco_Verde)_-.jpg",
+   "illustration": null,
+   "requete": "Charco Verde Canary Islands",
+   "fichier": "site-charco-verde.jpg"
+  },
+  "site-dunes-de-maspalomas": {
+   "credit": "Marc Ryckaert (MJJR), CC BY 3.0, via Wikimedia Commons",
+   "titre": "File:GC Dunas de Maspalomas R04.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:GC_Dunas_de_Maspalomas_R04.jpg",
+   "illustration": null,
+   "requete": "Dunas de Maspalomas",
+   "fichier": "site-dunes-de-maspalomas.jpg"
+  },
+  "site-roque-nublo": {
+   "credit": "Rvr, CC BY-SA 4.0, via Wikimedia Commons",
+   "titre": "File:Roque Nublo - Gran Canaria 01.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Roque_Nublo_-_Gran_Canaria_01.jpg",
+   "illustration": null,
+   "requete": "Roque Nublo Gran Canaria",
+   "fichier": "site-roque-nublo.jpg"
+  },
+  "site-palmitos-park": {
+   "credit": "H. Zell, CC BY-SA 3.0, via Wikimedia Commons",
+   "titre": "File:Ephippiorhynchus senegalensis - Palmitos Park.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ephippiorhynchus_senegalensis_-_Palmitos_Park.jpg",
+   "illustration": null,
+   "requete": "Palmitos Park Gran Canaria",
+   "fichier": "site-palmitos-park.jpg"
+  },
+  "site-poema-del-mar": {
+   "credit": "Aneta p, CC BY 4.0, via Wikimedia Commons",
+   "titre": "File:Poema del Mar, Gran Canaria.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Poema_del_Mar,_Gran_Canaria.jpg",
+   "illustration": null,
+   "requete": "Poema del Mar aquarium Las Palmas",
+   "fichier": "site-poema-del-mar.jpg"
+  },
+  "site-vegueta": {
+   "credit": "AnonymousUnknown author, Public domain, via Wikimedia Commons",
+   "titre": "File:Coronación de la Virgen, Casa de Colón (Las Palmas de Gran Canaria).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Coronaci%C3%B3n_de_la_Virgen,_Casa_de_Col%C3%B3n_(Las_Palmas_de_Gran_Canaria).jpg",
+   "illustration": null,
+   "requete": "Casa de Colón Las Palmas",
+   "fichier": "site-vegueta.jpg"
+  },
+  "site-puerto-colon-et-front-de-mer": {
+   "credit": "Edgar El, CC BY 3.0, via Wikimedia Commons",
+   "titre": "File:Teneriffa - Costa Adeje - Yachthafen Puerto Colón - panoramio.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Teneriffa_-_Costa_Adeje_-_Yachthafen_Puerto_Col%C3%B3n_-_panoramio.jpg",
+   "illustration": null,
+   "requete": "Puerto Colón Costa Adeje",
+   "fichier": "site-puerto-colon-et-front-de-mer.jpg"
+  },
+  "site-marina-rubicon": {
+   "credit": "Luis Miguel Bugallo Sánchez (Lmbuga), CC BY-SA 3.0, via Wikimedia Commons",
+   "titre": "File:Marina Rubicón - Playa Blanca - Lanzarote - MR12.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marina_Rubic%C3%B3n_-_Playa_Blanca_-_Lanzarote_-_MR12.jpg",
+   "illustration": null,
+   "requete": "Marina Rubicón Lanzarote",
+   "fichier": "site-marina-rubicon.jpg"
+  },
+  "site-phare-de-maspalomas": {
+   "credit": "Marc Ryckaert (MJJR), CC BY 3.0, via Wikimedia Commons",
+   "titre": "File:GC Faro de Maspalomas R05.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:GC_Faro_de_Maspalomas_R05.jpg",
+   "illustration": null,
+   "requete": "Faro de Maspalomas",
+   "fichier": "site-phare-de-maspalomas.jpg"
+  },
+  "hebergement-hovima-la-pinta": {
+   "credit": "Dietmar Rabich, CC BY-SA 4.0, via Wikimedia Commons",
+   "titre": "File:Costa Adeje (Tenerife, Spain), Playa del Veril -- 2026 -- 5351.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Costa_Adeje_(Tenerife,_Spain),_Playa_del_Veril_--_2026_--_5351.jpg",
+   "illustration": "Costa Adeje",
+   "requete": "Costa Adeje beach Canary Islands",
+   "fichier": "hebergement-hovima-la-pinta.jpg"
+  },
+  "hebergement-gf-victoria": {
+   "credit": "Dietmar Rabich, CC BY-SA 4.0, via Wikimedia Commons",
+   "titre": "File:Costa Adeje (Tenerife, Spain), Playa del Veril -- 2026 -- 5279.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Costa_Adeje_(Tenerife,_Spain),_Playa_del_Veril_--_2026_--_5279.jpg",
+   "illustration": "Costa Adeje",
+   "requete": "Costa Adeje beach Canary Islands",
+   "fichier": "hebergement-gf-victoria.jpg"
+  },
+  "hebergement-appartement-a-puerto-de-la-cruz": {
+   "credit": "Diego Delso, CC BY-SA 3.0, via Wikimedia Commons",
+   "titre": "File:Faro, Puerto de la Cruz, Tenerife, España, 2012-12-13, DD 01.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Faro,_Puerto_de_la_Cruz,_Tenerife,_Espa%C3%B1a,_2012-12-13,_DD_01.jpg",
+   "illustration": "Puerto de la Cruz",
+   "requete": "Puerto de la Cruz Canary Islands",
+   "fichier": "hebergement-appartement-a-puerto-de-la-cruz.jpg"
+  },
+  "hebergement-gran-tagoro-family-fun": {
+   "credit": "Vertounoir, CC BY-SA 4.0, via Wikimedia Commons",
+   "titre": "File:Playa Blanca lanzarote mars 2011.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Playa_Blanca_lanzarote_mars_2011.jpg",
+   "illustration": "Playa Blanca Lanzarote",
+   "requete": "Playa Blanca Lanzarote",
+   "fichier": "hebergement-gran-tagoro-family-fun.jpg"
+  },
+  "hebergement-iberostar-lanzarote-park": {
+   "credit": "kspltj .Polen, CC BY-SA 3.0, via Wikimedia Commons",
+   "titre": "File:HISZPANIA Playa Blanca Lanzarote - panoramio.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:HISZPANIA_Playa_Blanca_Lanzarote_-_panoramio.jpg",
+   "illustration": "Playa Blanca Lanzarote",
+   "requete": "Playa Blanca Lanzarote",
+   "fichier": "hebergement-iberostar-lanzarote-park.jpg"
+  },
+  "hebergement-lopesan-baobab": {
+   "credit": "Martin Falbisoner, CC BY-SA 4.0, via Wikimedia Commons",
+   "titre": "File:Lopesan Baobab, Maspalomas, May 2018 -3.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lopesan_Baobab,_Maspalomas,_May_2018_-3.jpg",
+   "illustration": null,
+   "requete": "Lopesan Baobab Canary Islands",
+   "fichier": "hebergement-lopesan-baobab.jpg"
+  },
+  "hebergement-riu-gran-canaria": {
+   "credit": "Gerd Fahrenhorst, CC BY 4.0, via Wikimedia Commons",
+   "titre": "File:Hotel Riu Gran Canaria, Straßenseite.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hotel_Riu_Gran_Canaria,_Stra%C3%9Fenseite.jpg",
+   "illustration": null,
+   "requete": "Riu Gran Canaria",
+   "fichier": "hebergement-riu-gran-canaria.jpg"
+  },
+  "hebergement-appartement-a-las-canteras": {
+   "credit": "Santamarcanda, CC BY-SA 4.0, via Wikimedia Commons",
+   "titre": "File:Wounded Pieris rapae on Las Canteras beach 05.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Wounded_Pieris_rapae_on_Las_Canteras_beach_05.jpg",
+   "illustration": "Las Canteras",
+   "requete": "Las Canteras beach Canary Islands",
+   "fichier": "hebergement-appartement-a-las-canteras.jpg"
+  },
+  "restaurant-ca-n-aya": {
+   "credit": "-wuppertaler, CC BY 4.0, via Wikimedia Commons",
+   "titre": "File:ESP Tenerife, Garachico, Charco de Alejo 0001.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:ESP_Tenerife,_Garachico,_Charco_de_Alejo_0001.jpg",
+   "illustration": "Garachico",
+   "requete": "Garachico beach Canary Islands",
+   "fichier": "restaurant-ca-n-aya.jpg"
+  },
+  "restaurant-guachinche-la-casona": {
+   "credit": "Photograph by Mike Peel (www.mikepeel.net)., CC BY-SA 4.0, via Wikimedia Commons",
+   "titre": "File:At La Orotava 2023 120 - Alocasia odora.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:At_La_Orotava_2023_120_-_Alocasia_odora.jpg",
+   "illustration": "La Orotava",
+   "requete": "La Orotava",
+   "fichier": "restaurant-guachinche-la-casona.jpg"
+  },
+  "restaurant-el-caleton": {
+   "credit": "Frank Vincentz, CC BY-SA 3.0, via Wikimedia Commons",
+   "titre": "File:Pájara - Puerto de la Cruz - Avenida El Puertito - El Caletón 06 ies.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P%C3%A1jara_-_Puerto_de_la_Cruz_-_Avenida_El_Puertito_-_El_Calet%C3%B3n_06_ies.jpg",
+   "illustration": null,
+   "requete": "El Caletón Canary Islands",
+   "fichier": "restaurant-el-caleton.jpg"
+  },
+  "restaurant-la-maresia": {
+   "credit": "Chmee2, CC BY-SA 3.0, via Wikimedia Commons",
+   "titre": "File:Senecio leucanthemifolius on the beach close to Órzola on Lanzarote, June 2013 (4).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Senecio_leucanthemifolius_on_the_beach_close_to_%C3%93rzola_on_Lanzarote,_June_2013_(4).jpg",
+   "illustration": "Órzola",
+   "requete": "Órzola beach Canary Islands",
+   "fichier": "restaurant-la-maresia.jpg"
+  },
+  "restaurant-el-recoveco-de-nara": {
+   "credit": "Frank Vincentz, CC BY-SA 3.0, via Wikimedia Commons",
+   "titre": "File:Arrecife-Teguise - Puerto de los Mármoles 02 ies.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Arrecife-Teguise_-_Puerto_de_los_M%C3%A1rmoles_02_ies.jpg",
+   "illustration": "Teguise",
+   "requete": "Teguise beach Canary Islands",
+   "fichier": "restaurant-el-recoveco-de-nara.jpg"
+  },
+  "restaurant-el-pescador": {
+   "credit": "Rosina Peixoto, CC BY-SA 3.0, via Wikimedia Commons",
+   "titre": "File:El Pescador en Plaza Muñoz.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:El_Pescador_en_Plaza_Mu%C3%B1oz.JPG",
+   "illustration": null,
+   "requete": "El Pescador",
+   "fichier": "restaurant-el-pescador.jpg"
+  },
+  "restaurant-paladar-tejeda": {
+   "credit": "Felix König, CC BY 3.0, via Wikimedia Commons",
+   "titre": "File:Berge von Tejeda.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Berge_von_Tejeda.JPG",
+   "illustration": "Tejeda",
+   "requete": "Tejeda Canary Islands",
+   "fichier": "restaurant-paladar-tejeda.jpg"
+  },
+  "restaurant-las-canteras-family-restaurant": {
+   "credit": "Pepelopex, CC BY-SA 3.0, via Wikimedia Commons",
+   "titre": "File:Las Canteras Beach - La Barra - Las Palmas Gran Canaria.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Las_Canteras_Beach_-_La_Barra_-_Las_Palmas_Gran_Canaria.jpg",
+   "illustration": "Las Canteras",
+   "requete": "Las Canteras beach Canary Islands",
+   "fichier": "restaurant-las-canteras-family-restaurant.jpg"
+  },
+  "plat-papas-arrugadas": {
+   "credit": "Tamorlan, CC BY-SA 3.0, via Wikimedia Commons",
+   "titre": "File:Mojo rojo - Papas arrugads.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Mojo_rojo_-_Papas_arrugads.JPG",
+   "illustration": null,
+   "requete": "Papas arrugadas mojo",
+   "fichier": "plat-papas-arrugadas.jpg"
+  },
+  "plat-queso-asado": {
+   "credit": "Neil Conway from Oakland, USA, CC BY 2.0, via Wikimedia Commons",
+   "titre": "File:Grilled Cheese and Tomato Soup (5899244194).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Grilled_Cheese_and_Tomato_Soup_(5899244194).jpg",
+   "illustration": null,
+   "requete": "Queso asado",
+   "fichier": "plat-queso-asado.jpg"
+  },
+  "plat-ropa-vieja": {
+   "credit": "Kpjas, CC BY-SA 4.0, via Wikimedia Commons",
+   "titre": "File:Ropa vieja Canarian style in Fataga, Gran Canaria, the Canary Islands.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Ropa_vieja_Canarian_style_in_Fataga,_Gran_Canaria,_the_Canary_Islands.JPG",
+   "illustration": null,
+   "requete": "Ropa vieja Canary Islands",
+   "fichier": "plat-ropa-vieja.jpg"
+  },
+  "plat-gofio": {
+   "credit": "Malopez 21, CC BY-SA 4.0, via Wikimedia Commons",
+   "titre": "File:El Gofio, gofio de trigo importado y Gofio de trigo del país.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:El_Gofio,_gofio_de_trigo_importado_y_Gofio_de_trigo_del_pa%C3%ADs.jpg",
+   "illustration": null,
+   "requete": "Gofio canario",
+   "fichier": "plat-gofio.jpg"
+  },
+  "plat-bienmesabe": {
+   "credit": "Xemenendura, CC BY 3.0, via Wikimedia Commons",
+   "titre": "File:Bienmesabe antequerano.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bienmesabe_antequerano.jpg",
+   "illustration": null,
+   "requete": "Bienmesabe",
+   "fichier": "plat-bienmesabe.jpg"
+  }
+ },
+ "manquants": [
+  "hebergement-villa-ou-appartement-a-playa-blanca",
+  "restaurant-la-tasquita-del-puerto"
+ ],
+ "videos": {
+  "general-0": {
+   "url": "https://www.youtube.com/watch?v=EPI4EFB744Y",
+   "titre": "Tenerife Vacation Travel Guide | Expedia",
+   "chaine": "Expedia",
+   "duree": 331,
+   "vues": 2144204
+  },
+  "general-1": {
+   "url": "https://www.youtube.com/watch?v=vBzhfnPpC9k",
+   "titre": "Lanzarote - TOP 20 Things to do | Best Beaches | Travel Guide & Food Tour | Canary Islands vlog 2023",
+   "chaine": "TraveLike",
+   "duree": 1523,
+   "vues": 190644
+  },
+  "general-2": {
+   "url": "https://www.youtube.com/watch?v=XKzEyM4mEe0",
+   "titre": "TOP 15 Things To Do In Gran Canaria 🇪🇸 Travel Guide",
+   "chaine": "Alice & Lucas Travel",
+   "duree": 286,
+   "vues": 180727
+  }
+ }
+}
